@@ -226,6 +226,17 @@ h1 a:hover, h2 a:hover, h3 a:hover, h4 a:hover,
 	border-bottom: none !important;
 }
 
+
+/* Przycisk instalacji PWA w menu */
+.site-nav a#install-pwa-btn {
+  color: #ff4d4d !important;
+  font-weight: 700;
+}
+
+.site-nav a#install-pwa-btn:hover {
+  color: #ff8080 !important;
+}
+
 /* Odsuniêcie ca³ej treœci od góry (pod sta³e menu) */
 body {
 	padding-top: 70px;
