@@ -438,3 +438,18 @@ html, body {
 	font-size: 0.85rem;
   }
 }
+
+/* ========================================
+   ODDZIELEÑIE WPISÓW NA LIŒCIE (post_preview.html)
+   ======================================== */
+
+.post-preview {
+  padding-bottom: 1.5rem;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid #000;
+}
+
+.post-preview:last-of-type {
+  border-bottom: none;
+  margin-bottom: 1rem;
+}
