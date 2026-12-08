@@ -1,1 +1,26 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>firefox on Paweł Klimczewski</title><link>https://pawelklimczewski.pl/tags/firefox/</link><description>Recent content in firefox on Paweł Klimczewski</description><generator>Hugo -- gohugo.io</generator><language>pl</language><lastBuildDate>Tue, 08 Dec 2026 12:20:34 +0200</lastBuildDate><atom:link href="https://pawelklimczewski.pl/tags/firefox/index.xml" rel="self" type="application/rss+xml"/><item><title>Korzystasz z Firefoksa? Śledź bloga przez RSS</title><link>https://pawelklimczewski.pl/2026/12/08/korzystasz-z-firefoksa-sledz-bloga-przez-rss/</link><pubDate>Tue, 08 Dec 2026 12:20:34 +0200</pubDate><guid>https://pawelklimczewski.pl/2026/12/08/korzystasz-z-firefoksa-sledz-bloga-przez-rss/</guid><description>Przygotowałem „apki” do mojego bloga, ale wiem, że „stare wilki” internetu często mają tylko Firefoksa, a na nim to wszystko nie działa. Sprytny lisek oferuje kanał RSS, czysty, prosty, anonimowy. Dzięki niemu dostaniesz powiadomienie o każdym nowym wpisie bez algorytmów, logowania, Chrome&amp;rsquo;a, itp. RSS możecie mieć w swym programie pocztowym, lub jako dodatek do przeglądarki.</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://w3.org"><channel><title>firefox on Paweł Klimczewski</title><link>https://pawelklimczewski.pl/tags/firefox/</link><description>Recent content in firefox on Paweł Klimczewski</description><generator>Hugo</generator><language>pl</language><lastBuildDate>Tue, 08 Dec 2026 12:20:34 +0200</lastBuildDate><atom:link href="https://pawelklimczewski.pl/tags/firefox/index.xml" rel="self" type="application/rss+xml"/><item><title>Korzystasz z Firefoksa? Śledź bloga przez RSS</title><link>https://pawelklimczewski.pl/2026/12/08/korzystasz-z-firefoksa-sledz-bloga-przez-rss/</link><pubDate>Tue, 08 Dec 2026 12:20:34 +0200</pubDate><guid>https://pawelklimczewski.pl/2026/12/08/korzystasz-z-firefoksa-sledz-bloga-przez-rss/</guid><description>&lt;p>
+&lt;img src="https://pawelklimczewski.pl/2026/12/08/korzystasz-z-firefoksa-sledz-bloga-przez-rss/okladka.webp" width="384" height="384" alt="okladka" style="max-width: 100%; height: auto;">
+&lt;/p>
+&lt;p>Przygotowałem „apki” do mojego bloga, ale wiem, że „stare wilki” internetu często mają tylko Firefoksa, a na nim to wszystko nie działa. Sprytny lisek oferuje kanał RSS, czysty, prosty, anonimowy. Dzięki niemu dostaniesz powiadomienie o każdym nowym wpisie bez algorytmów, logowania, Chrome&amp;rsquo;a, itp. RSS możecie mieć w swym programie pocztowym, lub jako dodatek do przeglądarki.&lt;/p>
+&lt;p>Jak dodać bloga do czytnika RSS w 30 sekund?&lt;/p>
+&lt;ol>
+&lt;li>W przeglądarce Firefox sprawdza się wtyczka Feedbro:&lt;/li>
+&lt;/ol>
+&lt;p>Otwórz menedżer dodatków (Ctrl + Shift + A), wyszukaj darmową wtyczkę Feedbro i zainstaluj ją.&lt;/p>
+&lt;p>Kliknij ikonę Feedbro -&amp;gt; Open Feed Reader -&amp;gt; ikonę „+” i wklej adres kanału RSS &lt;a href="https://pawelklimczewski.pl/index.xml" target="_blank" rel="noopener noreferrer">https://pawelklimczewski.pl/index.xml&lt;/a>
+.&lt;/p>
+&lt;ol start="2">
+&lt;li>W programie pocztowym Mozilla Thunderbird:&lt;/li>
+&lt;/ol>
+&lt;p>Wybierz z menu Plik -&amp;gt; Nowy -&amp;gt; Konta aktualności (RSS), wpisz nazwę bloga i wklej adres kanału: &lt;a href="https://pawelklimczewski.pl/index.xml" target="_blank" rel="noopener noreferrer">https://pawelklimczewski.pl/index.xml&lt;/a>
+&lt;/p>
+&lt;ol start="3">
+&lt;li>Na telefonie (Android / iPhone):&lt;/li>
+&lt;/ol>
+&lt;p>Wklej poniższy link do dowolnego czytnika RSS, np. Feedly, Inoreader lub NetNewsWire &lt;a href="https://pawelklimczewski.pl/index.xml" target="_blank" rel="noopener noreferrer">https://pawelklimczewski.pl/index.xml&lt;/a>
+&lt;/p>
+&lt;p>Wskazówka dodatkowa: Jeśli korzystasz z Firefoksa na smartfonie z Androidem, możesz też zainstalować bloga jako aplikację bezpośrednio z menu przeglądarki: gdy jesteś na &lt;a href="https://pawelklimczewski.pl/" target="_blank" rel="noopener noreferrer">https://pawelklimczewski.pl/&lt;/a>
+kliknij trzy kropki w rogu ekranu i wybierz „Zainstaluj”&lt;/p>
+&lt;p>
+&lt;img src="https://pawelklimczewski.pl/2026/12/08/korzystasz-z-firefoksa-sledz-bloga-przez-rss/pk_blog_logo.webp" width="180" height="180" alt="pk_blog_logo" style="max-width: 100%; height: auto;">
+&lt;/p></description></item></channel></rss>
