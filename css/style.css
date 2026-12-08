@@ -453,3 +453,22 @@ html, body {
   border-bottom: none;
   margin-bottom: 1rem;
 }
+
+/* ========================================
+   CZERWONA KROPKA PRZY "HOME" (nowy wpis w PWA)
+   ======================================== */
+
+.site-nav a.has-new-post {
+  position: relative;
+}
+
+.site-nav a.has-new-post::after {
+  content: "";
+  position: absolute;
+  top: 2px;
+  right: -10px;
+  width: 8px;
+  height: 8px;
+  background: #ff4d4d;
+  border-radius: 50%;
+}
