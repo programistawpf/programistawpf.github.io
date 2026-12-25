@@ -88,7 +88,7 @@ vertical-align: middle;
 .tabela-kontener .niebieski { color: #0070c0; font-weight: bold; }
 .tabela-kontener .zielony { color: #00b050; font-weight: bold; }
 &lt;/style>
-&lt;div class="tabela-kontener">
+&lt;div id="efemerydy" class="tabela-kontener">
 &lt;table>
 &lt;thead>
 &lt;tr>
